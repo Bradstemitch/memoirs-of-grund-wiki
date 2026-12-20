@@ -32,7 +32,7 @@ function RoleplayRoutes() {
               <p>Hello, Welcome to the Grund Wiki</p>
 
               <img
-                src={`src/images/maps/AucediaInlandSea.webp`}
+                src={`https://github.com/Bradstemitch/memoirs-of-grund-wiki/blob/main/src/images/maps/AucediaInlandSea.webp?raw=true`}
                 style={{ width: `100%` }}
               />
             </div>

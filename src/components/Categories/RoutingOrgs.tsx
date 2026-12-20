@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link, Outlet, Route, Routes } from 'react-router-dom';
-import OrgButton from './Organisations/OrgButton';
 import WikiPageBuilder from './wikiPage';
 import { OrganisationList } from '../../data/_OrgList';
 import { ORGANISATION_Core } from '../../data/__DATA_Core';
+import NationButton from './Nations/NationsButton';
 
 function OrgRouting(props: any) {
   return (
@@ -35,7 +35,7 @@ function OrgRouting(props: any) {
                       paddingRight: `10px`,
                     }}
                   >
-                    {OrgButton(ORGANISATION_Core[org], 100)}
+                    {NationButton(ORGANISATION_Core[org], 100)}
                   </Link>
                 ))}
               </span>

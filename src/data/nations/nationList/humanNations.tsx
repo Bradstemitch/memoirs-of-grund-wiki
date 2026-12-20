@@ -19,98 +19,98 @@ const species = {
 };
 
 const ARCADIA = {
-    ARCADIA_ASSERE: coreNationBuilder(`Assere`, EMBLEM[`./emblems/ArcadiaAssere.webp`], ``, [``, `City State`]),
-    ARCADIA_CERESSE: coreNationBuilder(`Ceresse`, EMBLEM[`./emblems/ArcadiaCeresse.webp`], ``, [``, `City State`]),
-    ARCADIA_COMINO: coreNationBuilder(`Comino`, EMBLEM[`./emblems/ArcadiaComino.webp`], ``, [``, `City State`]),
+    ARCADIA_ASSERE: coreNationBuilder(`Assere`, `emblems/ArcadiaAssere.webp`, ``, [``, `City State`]),
+    ARCADIA_CERESSE: coreNationBuilder(`Ceresse`, `emblems/ArcadiaCeresse.webp`, ``, [``, `City State`]),
+    ARCADIA_COMINO: coreNationBuilder(`Comino`, `emblems/ArcadiaComino.webp`, ``, [``, `City State`]),
 }
 
 const BRYTTH = {
-    BRYTTH_ALBION: coreNationBuilder(`Albion`, EMBLEM[`./emblems/Brytth.webp`], ``, [``, `Petty Kingdom`]),
-    BRYTTH_CAMBRIA: coreNationBuilder(`Cambria`, EMBLEM[`./emblems/Brytth.webp`], ``, [``, `Petty Kingdom`]),
-    BRYTTH_GLYNDEN: coreNationBuilder(`Glynden`, EMBLEM[`./emblems/Brytth.webp`], ``, [``, `Petty Kingdom`]),
+    BRYTTH_ALBION: coreNationBuilder(`Albion`, `emblems/Brytth.webp`, ``, [``, `Petty Kingdom`]),
+    BRYTTH_CAMBRIA: coreNationBuilder(`Cambria`, `emblems/Brytth.webp`, ``, [``, `Petty Kingdom`]),
+    BRYTTH_GLYNDEN: coreNationBuilder(`Glynden`, `emblems/Brytth.webp`, ``, [``, `Petty Kingdom`]),
 }
 
 const FOMOIRE = {
-    FOMOIRE_ANUNDING: coreNationBuilder(`Clan Anunding`, EMBLEM[`./emblems/Fomoire.webp`], ``, [``, `Tribal`]),
-    FOMOIRE_CIONAOITH: coreNationBuilder(`Clan Cionaoith`, EMBLEM[`./emblems/Fomoire.webp`], ``, [``, `Tribal`]),
-    FOMOIRE_HADHOGUNG: coreNationBuilder(`Clan Hadhogung`, EMBLEM[`./emblems/Fomoire.webp`], ``, [``, `Tribal`]),
-    FOMOIRE_HERMUNDING: coreNationBuilder(`Clan Hermunding`, EMBLEM[`./emblems/Fomoire.webp`], ``, [``, `Tribal`]),
-    FOMOIRE_MORTUNG: coreNationBuilder(`Clan Mortung`, EMBLEM[`./emblems/Fomoire.webp`], ``, [``, `Tribal`]),
-    FOMOIRE_MUIREANN: coreNationBuilder(`Clan Muireann`, EMBLEM[`./emblems/Fomoire.webp`], ``, [``, `Tribal`]),
-    FOMOIRE_OTRYGGUND: coreNationBuilder(`Clan Otryggund`, EMBLEM[`./emblems/Fomoire.webp`], ``, [``, `Tribal`]),
-    FOMOIRE_YRIING: coreNationBuilder(`Clan Yriing`, EMBLEM[`./emblems/Fomoire.webp`], ``, [``, `Tribal`]),
+    FOMOIRE_ANUNDING: coreNationBuilder(`Clan Anunding`, `emblems/Fomoire.webp`, ``, [``, `Tribal`]),
+    FOMOIRE_CIONAOITH: coreNationBuilder(`Clan Cionaoith`, `emblems/Fomoire.webp`, ``, [``, `Tribal`]),
+    FOMOIRE_HADHOGUNG: coreNationBuilder(`Clan Hadhogung`, `emblems/Fomoire.webp`, ``, [``, `Tribal`]),
+    FOMOIRE_HERMUNDING: coreNationBuilder(`Clan Hermunding`, `emblems/Fomoire.webp`, ``, [``, `Tribal`]),
+    FOMOIRE_MORTUNG: coreNationBuilder(`Clan Mortung`, `emblems/Fomoire.webp`, ``, [``, `Tribal`]),
+    FOMOIRE_MUIREANN: coreNationBuilder(`Clan Muireann`, `emblems/Fomoire.webp`, ``, [``, `Tribal`]),
+    FOMOIRE_OTRYGGUND: coreNationBuilder(`Clan Otryggund`, `emblems/Fomoire.webp`, ``, [``, `Tribal`]),
+    FOMOIRE_YRIING: coreNationBuilder(`Clan Yriing`, `emblems/Fomoire.webp`, ``, [``, `Tribal`]),
 }
 
 const GOL = {
-    GOL_CRAB: coreNationBuilder(`Golscrab`, EMBLEM[`./emblems/Gol.webp`], ``, [``, `Tribal`]),
-    GOL_YAK: coreNationBuilder(`Golyak`, EMBLEM[`./emblems/Gol.webp`], ``, [``, `Tribal`]),
+    GOL_CRAB: coreNationBuilder(`Golscrab`, `emblems/Gol.webp`, ``, [``, `Tribal`]),
+    GOL_YAK: coreNationBuilder(`Golyak`, `emblems/Gol.webp`, ``, [``, `Tribal`]),
 }
 
 const KRASAHEIM = {
-    KRASAHEIM_TELLAND: coreNationBuilder(`Clan Telland`, EMBLEM[`./emblems/Krasaheim.webp`], ``, [``, `Petty Kingdom`]),
-    KRASAHEIM_KNAY: coreNationBuilder(`Clan Knay`, EMBLEM[`./emblems/Krasaheim.webp`], ``, [``, `Petty Kingdom`]),
+    KRASAHEIM_TELLAND: coreNationBuilder(`Clan Telland`, `emblems/Krasaheim.webp`, ``, [``, `Petty Kingdom`]),
+    KRASAHEIM_KNAY: coreNationBuilder(`Clan Knay`, `emblems/Krasaheim.webp`, ``, [``, `Petty Kingdom`]),
 }
 
 const MESSAR = {
-    MESSAR_ATREA: coreNationBuilder(`Atrea`, EMBLEM[`./emblems/Messar.webp`], ``, [``, `Petty Kingdom`]),
-    MESSAR_BABACA: coreNationBuilder(`Babaca`, EMBLEM[`./emblems/Messar.webp`], ``, [``, `Petty Kingdom`]),
-    MESSAR_BRECCA: coreNationBuilder(`Brecca`, EMBLEM[`./emblems/MessarBrecca.webp`], ``, [``, `Petty Kingdom`]),
-    MESSAR_ETHYE: coreNationBuilder(`Ethye`, EMBLEM[`./emblems/MessarEthye.webp`], ``, [``, `Petty Kingdom`]),
-    MESSAR_MAARRA: coreNationBuilder(`Maarra`, EMBLEM[`./emblems/Messar.webp`], ``, [``, `Petty Kingdom`]),
-    MESSAR_NEAXE: coreNationBuilder(`Neaxe`, EMBLEM[`./emblems/MessarNeaxe.webp`], ``, [``, `Petty Kingdom`]),
-    MESSAR_SEAXE: coreNationBuilder(`Seaxe`, EMBLEM[`./emblems/MessarSeaxe.webp`], ``, [``, `Petty Kingdom`]),
-    MESSAR_SUDAR: coreNationBuilder(`Sudar`, EMBLEM[`./emblems/Messar.webp`], ``, [``, `Petty Kingdom`]),
-    MESSAR_TRIFE: coreNationBuilder(`Trife`, EMBLEM[`./emblems/MessarTrife.webp`], ``, [``, `Petty Kingdom`]),
-    MESSAR_WEAXE: coreNationBuilder(`Weaxe`, EMBLEM[`./emblems/MessarWeaxe.webp`], ``, [``, `Petty Kingdom`]),
+    MESSAR_ATREA: coreNationBuilder(`Atrea`, `emblems/Messar.webp`, ``, [``, `Petty Kingdom`]),
+    MESSAR_BABACA: coreNationBuilder(`Babaca`, `emblems/Messar.webp`, ``, [``, `Petty Kingdom`]),
+    MESSAR_BRECCA: coreNationBuilder(`Brecca`, `emblems/MessarBrecca.webp`, ``, [``, `Petty Kingdom`]),
+    MESSAR_ETHYE: coreNationBuilder(`Ethye`, `emblems/MessarEthye.webp`, ``, [``, `Petty Kingdom`]),
+    MESSAR_MAARRA: coreNationBuilder(`Maarra`, `emblems/Messar.webp`, ``, [``, `Petty Kingdom`]),
+    MESSAR_NEAXE: coreNationBuilder(`Neaxe`, `emblems/MessarNeaxe.webp`, ``, [``, `Petty Kingdom`]),
+    MESSAR_SEAXE: coreNationBuilder(`Seaxe`, `emblems/MessarSeaxe.webp`, ``, [``, `Petty Kingdom`]),
+    MESSAR_SUDAR: coreNationBuilder(`Sudar`, `emblems/Messar.webp`, ``, [``, `Petty Kingdom`]),
+    MESSAR_TRIFE: coreNationBuilder(`Trife`, `emblems/MessarTrife.webp`, ``, [``, `Petty Kingdom`]),
+    MESSAR_WEAXE: coreNationBuilder(`Weaxe`, `emblems/MessarWeaxe.webp`, ``, [``, `Petty Kingdom`]),
 }
 
 const MYCENAEAN_LEAGUE = {
-    MYCENAEAN_LEAGUE_AEGINA: coreNationBuilder(`Aegina Polis`, EMBLEM[`./emblems/MycenaeanLeagueAegina.webp`], ``, [`Mycenae`, `City State`]),
-    MYCENAEAN_LEAGUE_ELAE: coreNationBuilder(`Elae Polis`, EMBLEM[`./emblems/MycenaeanLeagueElae.webp`], ``, [`Mycenae`, `City State`]),
-    MYCENAEAN_LEAGUE_KNOSSOS: coreNationBuilder(`Knossos Polis`, EMBLEM[`./emblems/MycenaeanLeagueKnossos.webp`], ``, [`Mycenae`, `City State`]),
-    MYCENAEAN_LEAGUE_LACONIA: coreNationBuilder(`Laconia Polis`, EMBLEM[`./emblems/MycenaeanLeagueLaconia.webp`], ``, [`Mycenae`, `City State`]),
-    MYCENAEAN_LEAGUE_LERNA: coreNationBuilder(`Lerna Polis`, EMBLEM[`./emblems/MycenaeanLeagueLerna.webp`], ``, [`Mycenae`, `City State`]),
-    MYCENAEAN_LEAGUE_MYCENAE: coreNationBuilder(`Mycenae Polis`, EMBLEM[`./emblems/MycenaeanLeagueMycenae.webp`], ``, [`Mycenae`, `City State`]),
+    MYCENAEAN_LEAGUE_AEGINA: coreNationBuilder(`Aegina Polis`, `emblems/MycenaeanLeagueAegina.webp`, ``, [`Mycenae`, `City State`]),
+    MYCENAEAN_LEAGUE_ELAE: coreNationBuilder(`Elae Polis`, `emblems/MycenaeanLeagueElae.webp`, ``, [`Mycenae`, `City State`]),
+    MYCENAEAN_LEAGUE_KNOSSOS: coreNationBuilder(`Knossos Polis`, `emblems/MycenaeanLeagueKnossos.webp`, ``, [`Mycenae`, `City State`]),
+    MYCENAEAN_LEAGUE_LACONIA: coreNationBuilder(`Laconia Polis`, `emblems/MycenaeanLeagueLaconia.webp`, ``, [`Mycenae`, `City State`]),
+    MYCENAEAN_LEAGUE_LERNA: coreNationBuilder(`Lerna Polis`, `emblems/MycenaeanLeagueLerna.webp`, ``, [`Mycenae`, `City State`]),
+    MYCENAEAN_LEAGUE_MYCENAE: coreNationBuilder(`Mycenae Polis`, `emblems/MycenaeanLeagueMycenae.webp`, ``, [`Mycenae`, `City State`]),
 }
 
 export const NATION_Core_HumanRealms = {
-    ACRE: coreNationBuilder(`Bishopric of Acre`, EMBLEM[`./emblems/ArcadiaAcre.webp`], ``, [`Acre`, `Kingdom`]),
-    AKITSUDO: coreNationBuilder(`Akitsudan Empire`, EMBLEM[`./emblems/Akitsudo.webp`], ``, [`Akitsudo`, `Empire`, `Human Realm`]),
-    ALLAIRE: coreNationBuilder(`Allairan Empire`, EMBLEM[`./emblems/Allaire.webp`], ``, [`Allaire`, `Empire`, `Human Realm`]),
-    ARCADIA: coreNationBuilder(`Republic of Arcadia`, EMBLEM[`./emblems/Arcadia.webp`], ``, [``, `Empire`, `Human Realm`]),
+    ACRE: coreNationBuilder(`Bishopric of Acre`, `emblems/ArcadiaAcre.webp`, ``, [`Acre`, `Kingdom`]),
+    AKITSUDO: coreNationBuilder(`Akitsudan Empire`, `emblems/Akitsudo.webp`, ``, [`Akitsudo`, `Empire`, `Human Realm`]),
+    ALLAIRE: coreNationBuilder(`Allairan Empire`, `emblems/Allaire.webp`, ``, [`Allaire`, `Empire`, `Human Realm`]),
+    ARCADIA: coreNationBuilder(`Republic of Arcadia`, `emblems/ZZZ.webp`, ``, [``, `Empire`, `Human Realm`]),
     ...ARCADIA,
-    BRYTTH: coreNationBuilder(`Kingdom of Brytth`, EMBLEM[`./emblems/Brytth.webp`], ``, [`Brytth`, `Kingdom`, `Human Realm`]),
+    BRYTTH: coreNationBuilder(`Kingdom of Brytth`, `emblems/Brytth.webp`, ``, [`Brytth`, `Kingdom`, `Human Realm`]),
     ...BRYTTH,
-    CALETH: coreNationBuilder(`Calethean Empire`, EMBLEM[`./emblems/Caleth.webp`], ``, [`Caleth`, `Empire`, `Human Realm`]),
-    CARNA: coreNationBuilder(`Senātus Populusque Cārnānus`, EMBLEM[`./emblems/Carna.webp`], ``, [`Carna`, `Empire`, `Human Realm`]),
-    FOMOIRE: coreNationBuilder(`Fomorian Clans`, EMBLEM[`./emblems/Fomoire.webp`], ``, [`Fomoire`, `Kingdom`, `Human Realm`]),
+    CALETH: coreNationBuilder(`Calethean Empire`, `emblems/Caleth.webp`, ``, [`Caleth`, `Empire`, `Human Realm`]),
+    CARNA: coreNationBuilder(`Senātus Populusque Cārnānus`, `emblems/Carna.webp`, ``, [`Carna`, `Empire`, `Human Realm`]),
+    FOMOIRE: coreNationBuilder(`Fomorian Clans`, `emblems/Fomoire.webp`, ``, [`Fomoire`, `Kingdom`, `Human Realm`]),
     ...FOMOIRE,
-    GOL: coreNationBuilder(`Gol Clans`, EMBLEM[`./emblems/Gol.webp`], ``, [``, `Kingdom`, `Human Realm`]),
+    GOL: coreNationBuilder(`Gol Clans`, `emblems/Gol.webp`, ``, [``, `Kingdom`, `Human Realm`]),
     ...GOL,
-    KEBECH: coreNationBuilder(`Kebech`, EMBLEM[`./emblems/Kebech.webp`], ``, [`Kebech`, `Empire`, `Human Realm`]),
-    KRASAHEIM: coreNationBuilder(`Isle of Krasaheim`, EMBLEM[`./emblems/Krasaheim.webp`], ``, [``, `Kingdom`, `Human Realm`]),
+    KEBECH: coreNationBuilder(`Kebech`, `emblems/Kebech.webp`, ``, [`Kebech`, `Empire`, `Human Realm`]),
+    KRASAHEIM: coreNationBuilder(`Isle of Krasaheim`, `emblems/Krasaheim.webp`, ``, [``, `Kingdom`, `Human Realm`]),
     ...KRASAHEIM,
-    MESSAR: coreNationBuilder(`Messan Heptarchy`, EMBLEM[`./emblems/Messar.webp`], `May - sar`, [`Messar`, `Kingdom`, `Human Realm`]),
+    MESSAR: coreNationBuilder(`Messan Heptarchy`, `emblems/Messar.webp`, `May - sar`, [`Messar`, `Kingdom`, `Human Realm`]),
     ...MESSAR,
-    MYCENAEAN_LEAGUE: coreNationBuilder(`Mycenaean League`, EMBLEM[`./emblems/MycenaeanLeague.webp`], ``, [`Mycenae`, `Kingdom`, `Human Realm`]),
+    MYCENAEAN_LEAGUE: coreNationBuilder(`Mycenaean League`, `emblems/MycenaeanLeague.webp`, ``, [`Mycenae`, `Kingdom`, `Human Realm`]),
     ...MYCENAEAN_LEAGUE,
-    NAGRA: coreNationBuilder(`Nagra`, EMBLEM[`./emblems/Nagra.webp`], ``, [`Nagra`, `Empire`, `Human Realm`]),
-    TUATHA_DE_DANANN: coreNationBuilder(`Tuatha de Danann`, EMBLEM[`./emblems/TuathaDeDanann.webp`], ``, [`Tuatha`, `Kingdom`, `Human Realm`]),
-    DUREGAR: coreNationBuilder(`Duregar`, EMBLEM[`./emblems/TuathaDeDanann.webp`], ``, [`Duregar`, `Kingdom`, `Dwarven Realm`]),
-    URUK: coreNationBuilder(`Uruk`, EMBLEM[`./emblems/TuathaDeDanann.webp`], ``, [`Uruk`, `Kingdom`, `Orc Realm`]),
-    STRIX: coreNationBuilder(`Strix`, EMBLEM[`./emblems/TuathaDeDanann.webp`], ``, [`Strix`, `City State`, `Minor Realm`]),
+    NAGRA: coreNationBuilder(`Nagra`, `emblems/ZZZ.webp`, ``, [`Nagra`, `Empire`, `Human Realm`]),
+    TUATHA_DE_DANANN: coreNationBuilder(`Tuatha de Danann`, `emblems/ZZZ.webp`, ``, [`Tuatha`, `Kingdom`, `Human Realm`]),
+    DUREGAR: coreNationBuilder(`Duregar`, `emblems/ZZZ.webp`, ``, [`Duregar`, `Kingdom`, `Dwarven Realm`]),
+    URUK: coreNationBuilder(`Uruk`, `emblems/ZZZ.webp`, ``, [`Uruk`, `Kingdom`, `Orc Realm`]),
+    STRIX: coreNationBuilder(`Strix`, `emblems/ZZZ.webp`, ``, [`Strix`, `City State`, `Minor Realm`]),
 };
 
 export const NATION_Core_ElvenRealms = {
-    DROW: coreNationBuilder(`Drow Empire`, EMBLEM[`./emblems/Drow.webp`], ``, [`Drow`, `Empire`, 'Elven Realm',]),
-    SYLVAN: coreNationBuilder(`Sylvan Realms`, EMBLEM[`./emblems/Sylvan.webp`], ``, [`Sylvan`, `Kingdom`, 'Elven Realm']),
-    SYLVAN_ORCHID: coreNationBuilder(`Orchid Hall`, EMBLEM[`./emblems/Sylvan.webp`], ``, [`Sylvan`, `City State`]),
+    DROW: coreNationBuilder(`Drow Empire`, `emblems/Drow.webp`, ``, [`Drow`, `Empire`, 'Elven Realm',]),
+    SYLVAN: coreNationBuilder(`Sylvan Realms`, `emblems/Sylvan.webp`, ``, [`Sylvan`, `Kingdom`, 'Elven Realm']),
+    SYLVAN_ORCHID: coreNationBuilder(`Orchid Hall`, `emblems/Sylvan.webp`, ``, [`Sylvan`, `City State`]),
 }
 
 export const NATION_Core_GoblinRealms = {
-    GOBLIN_EMPIRE_ERD: coreNationBuilder(`Zrol Erd`, EMBLEM[`./emblems/GoblinErd.webp`], ``, [``, `Tribal`, `Goblin Realm`]),
-    GOBLIN_EMPIRE_JAAX: coreNationBuilder(`Ferd Jaax`, EMBLEM[`./emblems/GoblinJaax.webp`], ``, [``, `Tribal`, `Goblin Realm`]),
-    GOBLIN_EMPIRE_KAAK: coreNationBuilder(`Zrol Kaak`, EMBLEM[`./emblems/GoblinKaak.webp`], ``, [``, `Tribal`, `Goblin Realm`]),
-    GOBLIN_EMPIRE_KLIR: coreNationBuilder(`Ferd Klir`, EMBLEM[`./emblems/GoblinKlir.webp`], ``, [``, `Tribal`, `Goblin Realm`]),
-    GOBLIN_EMPIRE_SRALB: coreNationBuilder(`Zrol Sralb`, EMBLEM[`./emblems/GoblinSralb.webp`], ``, [``, `Tribal`, `Goblin Realm`]),
+    GOBLIN_EMPIRE_ERD: coreNationBuilder(`Zrol Erd`, `emblems/GoblinErd.webp`, ``, [``, `Tribal`, `Goblin Realm`]),
+    GOBLIN_EMPIRE_JAAX: coreNationBuilder(`Ferd Jaax`, `emblems/GoblinJaax.webp`, ``, [``, `Tribal`, `Goblin Realm`]),
+    GOBLIN_EMPIRE_KAAK: coreNationBuilder(`Zrol Kaak`, `emblems/GoblinKaak.webp`, ``, [``, `Tribal`, `Goblin Realm`]),
+    GOBLIN_EMPIRE_KLIR: coreNationBuilder(`Ferd Klir`, `emblems/GoblinKlir.webp`, ``, [``, `Tribal`, `Goblin Realm`]),
+    GOBLIN_EMPIRE_SRALB: coreNationBuilder(`Zrol Sralb`, `emblems/GoblinSralb.webp`, ``, [``, `Tribal`, `Goblin Realm`]),
 }

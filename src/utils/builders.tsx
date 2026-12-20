@@ -33,9 +33,7 @@ export function coreCharacterBuilder(
     nameObj,
     (forname + surname).replace(/\s/g, ``),
     `characters`,
-    THUMBNAIL[
-    `./characters/THUMBNAIL_${latinize((forname + surname).replace(/\s/g, ``))}.webp`
-    ],
+    `characters/THUMBNAIL_${latinize((forname + surname).replace(/\s/g, ``))}.webp`,
     pronunciation,
     tags
   );
@@ -95,12 +93,12 @@ export function coreNationBuilder(
     tags
   );
 }
-export function coreOrganisationBuilder(name: any, tags: string[]) {
+export function coreOrganisationBuilder(name: any, imageLoc: string, tags: string[]) {
   return coreBuilder(
     name,
     name.replace(/\s/g, ``),
     `organisation`,
-    ``,
+    imageLoc,
     ``,
     tags
   );
