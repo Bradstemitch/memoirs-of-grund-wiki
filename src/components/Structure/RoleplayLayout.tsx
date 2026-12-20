@@ -22,17 +22,7 @@ import IconButton from '@mui/material/IconButton';
 import MenuIcon from '@mui/icons-material/Menu';
 import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
 import ChevronRightIcon from '@mui/icons-material/ChevronRight';
-import HomeListLink from './ListLinks/LinkHome';
-import LinkCreatures from './ListLinks/LinkCreatures';
-import LinkArmoury from './ListLinks/LinkArmoury';
-import LinkMagicItems from './ListLinks/LinkMagicItems';
-import LinkReligions from './ListLinks/LinkReligions';
 import LinkMap from './ListLinks/LinkMap';
-import LinkNations from './ListLinks/LinkNations';
-import LinkCharacters from './ListLinks/LinkCharacters';
-import LinkTimeline from './ListLinks/LinkTimeline';
-import LinkRumours from './ListLinks/LinkRumours';
-import LinkOrganisations from './ListLinks/LinkOrganisations';
 import ListItem from '@mui/material/ListItem';
 import ListItemButton from '@mui/material/ListItemButton';
 import ListItemIcon from '@mui/material/ListItemIcon';
@@ -156,18 +146,21 @@ function RoleplayLayout(props: LayoutProps) {
     setOpen(false);
   };
 
-
   function listLink(name: string, icon: any, url?: string) {
     function homeCheck() {
       if (name === 'Home') {
-        return '/'
+        return `/`
       } else {
-        return `/${name.toLowerCase()}`
+        if (url) {
+          return `/${url}`
+        } else {
+          return `/${name.toLowerCase()}`
+        }
       }
     }
     return (
       <ListItem key={url || name.toLowerCase()} disablePadding sx={{ display: `block` }}>
-        <Link to={`${url || homeCheck()}`}>
+        <Link to={`${homeCheck()}`}>
           <ListItemButton
             sx={{
               minHeight: 48,
