@@ -1,19 +1,30 @@
 import latinize from 'latinize';
-import { THUMBNAIL } from '../images/_images';
+import { GIT_HOSTED, THUMBNAIL } from '../images/_images';
 
 function coreBuilder(
-  name: any,
-  filename: any,
-  fileLoc: any,
-  imageLoc: any,
-  pronunciation: any,
-  tags: string[]
+  {
+    name,
+    filename,
+    fileLoc,
+    imageLoc,
+    thumbImageLoc,
+    pronunciation,
+    tags }: {
+      name: any,
+      filename: any,
+      fileLoc: any,
+      imageLoc: string,
+      thumbImageLoc: string,
+      pronunciation: any,
+      tags: string[]
+    }
 ) {
   return {
     name: name,
     fileName: latinize(filename),
     fileLoc: fileLoc,
     imageLoc: imageLoc,
+    thumbImageLoc: thumbImageLoc,
     pronunciation: pronunciation,
     tags: tags,
   };
@@ -29,14 +40,16 @@ export function coreCharacterBuilder(
     fore: forname,
     sur: surname,
   };
-  return coreBuilder(
-    nameObj,
-    (forname + surname).replace(/\s/g, ``),
-    `characters`,
-    `characters/THUMBNAIL_${latinize((forname + surname).replace(/\s/g, ``))}.webp`,
-    pronunciation,
-    tags
-  );
+  const image = GIT_HOSTED(`characters`, `${latinize((forname + surname).replace(/\s/g, ``))}.webp`)
+  return coreBuilder({
+    name: nameObj,
+    filename: (forname + surname).replace(/\s/g, ``),
+    fileLoc: `characters`,
+    imageLoc: image[0],
+    thumbImageLoc: image[1],
+    pronunciation: pronunciation,
+    tags: tags
+  });
 }
 export function coreCreatureBuilder(
   name: string,
@@ -48,14 +61,15 @@ export function coreCreatureBuilder(
   group?: string
 ) {
   return {
-    ...coreBuilder(
-      name,
-      (faction + name).replace(/\s/g, ``),
-      `creatures`,
-      ``,
-      ``,
-      tags
-    ),
+    ...coreBuilder({
+      name: name,
+      filename: (faction + name).replace(/\s/g, ``),
+      fileLoc: `creatures`,
+      imageLoc: ``,
+      thumbImageLoc: ``,
+      pronunciation: ``,
+      tags: tags
+    }),
     creatureType: creatureType,
     species: species,
     faction: faction,
@@ -69,45 +83,67 @@ export function coreLocationBuilder(
   pronunciation: string,
   tags: string[]
 ) {
-  return coreBuilder(
-    name,
-    name.toLowerCase(),
-    `locations`,
-    ``,
-    pronunciation,
-    tags
-  );
+  return coreBuilder({
+    name: name,
+    filename: name.toLowerCase(),
+    fileLoc: `locations`,
+    imageLoc: ``,
+    thumbImageLoc: ``,
+    pronunciation: pronunciation,
+    tags: tags
+  });
 }
 export function coreNationBuilder(
   name: any,
-  imageLoc: any,
+  imageLoc: string[],
   pronunciation: string,
   tags: string[]
 ) {
-  return coreBuilder(
-    name,
-    name.replace(/\s/g, ``),
-    `nations`,
-    imageLoc,
-    pronunciation,
-    tags
-  );
+  return coreBuilder({
+    name: name,
+    filename: name.replace(/\s/g, ``),
+    fileLoc: `nations`,
+    imageLoc: imageLoc[0] || ``,
+    thumbImageLoc: imageLoc[1] || ``,
+    pronunciation: pronunciation,
+    tags: tags
+  });
 }
-export function coreOrganisationBuilder(name: any, imageLoc: string, tags: string[]) {
-  return coreBuilder(
-    name,
-    name.replace(/\s/g, ``),
-    `organisation`,
-    imageLoc,
-    ``,
-    tags
-  );
+export function coreOrganisationBuilder(
+  name: any, 
+  imageLoc: string[], 
+  tags: string[]) {
+  return coreBuilder({
+    name: name,
+    filename: name.replace(/\s/g, ``),
+    fileLoc: `organisation`,
+    imageLoc: imageLoc[0] || ``,
+    thumbImageLoc: imageLoc[1] || ``,
+    pronunciation: ``,
+    tags: tags
+  });
 }
 export function coreReligionBuilder(name: any, tags: string[]) {
-  return coreBuilder(name, name.replace(/\s/g, ``), `religions`, ``, ``, tags);
+  return coreBuilder({
+    name: name,
+    filename: name.replace(/\s/g, ``),
+    fileLoc: `religions`,
+    imageLoc: ``,
+    thumbImageLoc: ``,
+    pronunciation: ``,
+    tags: tags
+  });
 }
 export function coreSpeciesBuilder(name: any, tags: string[]) {
-  return coreBuilder(name, name.replace(/\s/g, ``), `species`, ``, ``, tags);
+  return coreBuilder({
+    name: name,
+    filename: name.replace(/\s/g, ``),
+    fileLoc: `species`,
+    imageLoc: ``,
+    thumbImageLoc: ``,
+    pronunciation: ``,
+    tags: tags
+  });
 }
 
 export function detailBuilder(name: any, detail: string) {
@@ -118,22 +154,22 @@ export function detailBuilder(name: any, detail: string) {
 }
 
 export function coreItemMagicBuilder(
-  name: any,
-  epitath: string,
+  name: string[],
   variants: string[],
-  imageLoc: string,
+  imageLoc: string[],
   tags: string[]
 ) {
   return {
-    ...coreBuilder(
-      name,
-      name.replace(/\s/g, ``),
-      `magicItems`,
-      imageLoc,
-      ``,
-      tags
-    ),
+    ...coreBuilder({
+      name: name[0],
+      filename: name[0].replace(/\s/g, ``),
+      fileLoc: `magicItems`,
+      imageLoc: imageLoc[0] || ``,
+      thumbImageLoc: imageLoc[1] || ``,
+      pronunciation: ``,
+      tags: tags
+    }),
     variants: variants,
-    epitath: epitath,
+    epitath: name[1] || undefined,
   };
 }

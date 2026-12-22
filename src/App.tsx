@@ -8,6 +8,7 @@ import {
   BrowserRouter,
 } from 'react-router-dom';
 import RoleplayRoutes from './components/Structure/RoleplayRoutes';
+import { useEffect } from 'react';
 
 function App() {
   return (

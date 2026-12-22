@@ -32,7 +32,24 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
+}
+
+.ImageButton {
+  padding-top: 5px;
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+  /* display: inline-block; */
+  /* text-align: center; */
+  vertical-align: top;
+  display: inline-block;
+  background-color: white;
+  border: none;
+}
+
+.ImageButton:hover {
+  background-color: lightgray;
 }

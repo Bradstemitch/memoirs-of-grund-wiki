@@ -6,6 +6,7 @@ import WikiPageBuilder from './wikiPage';
 import { Table, TableRow, TableCell, TableBody } from '@mui/material';
 import { ArmouryListMagic } from '../../data/_ArmouryList';
 import { ARMOURY_Core } from '../../data/__DATA_Core';
+import ImageButton from './Nations/NationsButton';
 
 const creatureTypes = [{ type: `Human`, subtypes: [`Akitsudan Empire`, `Allairan Empire`, `Arcadian Empire`, `Republic of Arcadia`, `Brytthonic Kingdoms`, `S.P.Q.C`, `Fomorian Clans`, `Isle of Krasaheim`, `Messan Heptarchy`, `Mycenaean League`, `Vindictis Confederation`, `Prometheus Initiative`, `Outlaws`,], }, { type: `Elf`, subtypes: [`Alder`, `Drow`, `Sylvan`], }, { type: `Inpw`, }, { type: `Goblin`, subtypes: [`clanless`], }, { type: `Construct`, }, { type: `Dragon`, subtypes: [`High Dragon`], }, { type: `Fey`, subtypes: [`Dryad`], }, { type: `Fiend`, subtypes: [`Vampire`], }, { type: `Giant`, subtypes: [`Ogre`], }, { type: `Monster`, }, { type: `Undead`, subtypes: [`Ghoul`], },
 ];
@@ -72,7 +73,7 @@ function MagicItemsRouting(props: any) {
                                   key={item.fileName + `-creaturePage-Link`}
                                   to={`/magicItems/${item.fileName}`}
                                 >
-                                  <button>{item.name}</button>
+                                  {ImageButton({ item: item, width: 80, imageBool: false })}
                                 </Link>
                               );
                             })}

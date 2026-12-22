@@ -3,7 +3,7 @@ import { Link, Outlet, Route, Routes } from 'react-router-dom';
 import { NationList } from '../../../data/_NationList';
 import NationBox from './NationBox';
 import { cultureTypes, nationTypes } from '../../../data/CategoryList';
-import NationButton from './NationsButton';
+import ImageButton from './NationsButton';
 import { NATION_Core } from '../../../data/__DATA_Core';
 import { Table, TableRow, TableCell } from '@mui/material';
 import TabContext from '@mui/lab/TabContext';
@@ -65,7 +65,7 @@ function createNationTable(list: any) {
                             paddingRight: `10px`,
                           }}
                         >
-                          {NationButton(nation, 100)}
+                          {ImageButton({ item: nation, width: 100 })}
                         </Link>
                       );
                     })}
@@ -108,7 +108,7 @@ function NationsRouting(props: any) {
                 <TabPanel value={`culture`}>
                   {createNationTable(cultureTypes)}
                 </TabPanel>
-                
+
                 <TabPanel value={`status`}>
                   {createNationTable(nationTypes)}
                 </TabPanel>

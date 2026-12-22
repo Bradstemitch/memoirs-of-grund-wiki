@@ -9,7 +9,7 @@ import { factions } from '../../data/CategoryList';
 import { Table, TableCell, TableRow } from '@mui/material';
 import { THUMBNAIL } from '../../images/_images';
 import WikiPageBuilder from './wikiPage';
-import NationButton from './Nations/NationsButton';
+import ImageButton from './Nations/NationsButton';
 
 function characterButton(character: any) {
   return (
@@ -31,6 +31,7 @@ function characterButton(character: any) {
 function CharacterRouting(props: any) {
   const [value, setValue] = React.useState(`Affiliation`);
   const handleChange = (event: React.SyntheticEvent, newValue: string) => {
+
     setValue(newValue);
   };
   return (
@@ -43,41 +44,79 @@ function CharacterRouting(props: any) {
       >
         <Route index element={
           <div>
-            <h2>Characters</h2>
+            <h2>
+              Characters</h2>
             <TabContext value={value}>
               <TabList onChange={handleChange} aria-label="lab API tabs example" >
                 <StyledTab label={`Affiliation`} value={`Affiliation`} />
                 <StyledTab label={`None`} value={`None`} />
               </TabList>
-              <TabPanel value={`Affiliation`}> {factions.map((faction: any) => {
-                const subCategories: string[] = []; if (faction.subCat) { faction.subCat.forEach((e: any) => { subCategories.push(e.searchCat); }); } if (faction.subCat) return (<Table size="small" aria-label="purchases" key={faction.single + `-creaturesRouting-creatureType-table`} >
-                  <tbody>
-                    <TableRow>
-                      <TableCell colSpan={2}>
-                        <strong key={faction.single + `-creaturesRouting-creatureType-header`} > {faction.plural} </strong>
-                      </TableCell>
-                    </TableRow>
-                    <TableRow sx={{ '& > .MuiTableCell-root': { borderBottom: `unset`, }, }} >
-                      <TableCell style={{ paddingBottom: `20px` }}>
-                        <Table size="small" key={faction.single + `-creaturesRouting-creatureSubType-table`} >
-                          <tbody> {faction.subCat && faction.subCat.map((system: any) => {
-                            const catFilteredList = CharacterList.filter((i: any) => i.tags!.some((e: any) => e === system.searchCat)); return (<TableRow sx={{ '& > .MuiTableCell-root': { borderBottom: `unset`, }, }} key={system.searchCat + `-creaturesRouting-creatureSubType-tableRow`} >
-                              <TableCell style={{ minWidth: `65px`, width: `90px`, textAlign: `right`, verticalAlign: `top`, paddingRight: 0, }} >
-                                <strong>{system.single}</strong>
-                              </TableCell>
-                              <TableCell> {catFilteredList.filter((i: any) => i.tags!.some((e: any) => e === system.searchCat)).map((character: any) => { return (<Link key={character.fileName + `-creaturePage-Link`} to={`/${character.fileLoc}/${character.fileName}`} > {NationButton(character, 80, `${character.name.fore} ${character.name.sur}`)} </Link>); })} </TableCell>
-                            </TableRow>);
-                          })} </tbody>
-                        </Table>
-                      </TableCell>
-                    </TableRow>
-                  </tbody>
-                </Table>);
-              })} </TabPanel>
-              <TabPanel value={`None`}> {CharacterList.map((character) => { return NationButton(character, 80, `${character.name.fore} ${character.name.sur}`); })} </TabPanel>
+              <TabPanel value={`Affiliation`}>
+                {factions.map((faction: any) => {
+                  const subCategories: string[] = []; if (faction.subCat) {
+                    faction.subCat.forEach((e: any) => {
+                      subCategories.push(e.searchCat);
+                    });
+                  }
+                  if (faction.subCat)
+                    return (<Table size="small" aria-label="purchases" key={faction.single + `-creaturesRouting-creatureType-table`} >
+                      <tbody>
+                        <TableRow>
+                          <TableCell colSpan={2}>
+                            <strong key={faction.single + `-creaturesRouting-creatureType-header`} >
+                              {faction.plural} </strong>
+                          </TableCell>
+                        </TableRow>
+                        <TableRow sx={{ '& > .MuiTableCell-root': { borderBottom: `unset`, }, }} >
+                          <TableCell style={{ paddingBottom: `20px` }}>
+                            <Table size="small" key={faction.single + `-creaturesRouting-creatureSubType-table`} >
+                              <tbody>
+                                {faction.subCat && faction.subCat.map((system: any) => {
+                                  const catFilteredList = CharacterList.filter((i: any) => i.tags!.some((e: any) => e === system.searchCat));
+                                  return (<TableRow sx={{ '& > .MuiTableCell-root': { borderBottom: `unset`, }, }} key={system.searchCat + `-creaturesRouting-creatureSubType-tableRow`} >
+                                    <TableCell style={{ minWidth: `65px`, width: `90px`, textAlign: `right`, verticalAlign: `top`, paddingRight: 0, }} >
+                                      <strong>
+                                        {system.single}</strong>
+                                    </TableCell>
+                                    <TableCell>
+                                      {catFilteredList.filter((i: any) => i.tags!.some((e: any) => e === system.searchCat)).map(
+                                        (character: any) => {
+                                          return (
+                                            <Link key={character.fileName + `-creaturePage-Link`} to={`/${character.fileLoc}/${character.fileName}`} >
+                                              {ImageButton({ item: character, width: 80, nameOverride: `${character.name.fore} ${character.name.sur}` })}
+                                            </Link>
+                                          );
+                                        })}
+                                    </TableCell>
+                                  </TableRow>
+                                  );
+                                })} </tbody>
+                            </Table>
+                          </TableCell>
+                        </TableRow>
+                      </tbody>
+                    </Table>
+                    );
+                })} </TabPanel>
+              <TabPanel value={`None`}>
+                {CharacterList.map((character) => {
+                  return (
+                    <Link key={character.fileName + `-creaturePage-Link`} to={`/${character.fileLoc}/${character.fileName}`} >
+                      {ImageButton({ item: character, width: 80, nameOverride: `${character.name.fore} ${character.name.sur}` })}
+                    </Link>
+                  )
+
+                })}
+              </TabPanel>
             </TabContext>
           </div>} />
-        {CharacterList.map((char) => { return (<Route key={char.fileName + `-creaturePage-Route`} path={char.fileName} element={<WikiPageBuilder key={char.fileName + `-creaturePage-CreatureBox`} width={`100%`} height={`auto`} roleplaySystem={props.roleplaySystem} context={char} />} />); })}
+        {CharacterList.map((char) => {
+          return (
+            <Route key={char.fileName + `-creaturePage-Route`}
+              path={char.fileName}
+              element={<WikiPageBuilder key={char.fileName + `-creaturePage-CreatureBox`} width={`100%`} height={`auto`} roleplaySystem={props.roleplaySystem} context={char} />}
+            />);
+        })}
       </Route>
     </Routes>
   );

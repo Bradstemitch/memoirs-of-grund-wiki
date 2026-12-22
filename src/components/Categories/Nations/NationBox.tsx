@@ -4,7 +4,7 @@ import TabContext from '@mui/lab/TabContext';
 import TabList from '@mui/lab/TabList';
 import TabPanel from '@mui/lab/TabPanel';
 import { styled, Table, TableCell, TableRow } from '@mui/material';
-import NationButton from './NationsButton';
+import ImageButton from './NationsButton';
 import { Link } from 'react-router-dom';
 import { WikiBar } from '../../../utils/wiki';
 
@@ -125,7 +125,7 @@ function NationBox(props: NationBoxProps) {
                             paddingRight: `10px`,
                           }}
                         >
-                          {NationButton(x, 80)}
+                          {ImageButton({item:x, width:80})}
                         </Link>
                       ))}
                   </div>

@@ -1,4 +1,4 @@
-import { EMBLEM } from '../../../images/_images';
+import { GIT_HOSTED } from '../../images/_images';
 import { coreOrganisationBuilder } from '../../utils/builders';
 
 const fiend = [`fiend`];
@@ -18,31 +18,31 @@ const species = {
   Outlaw: [...fiend, `Outlaws`],
 };
 export const ARCADIA_MERCENARIES = {
-  PALE_HOST: coreOrganisationBuilder(`Pale Host`, `emblems/ZZZ.webp`, [``]),
-  BAND_OF_SONS: coreOrganisationBuilder(`Band of Sons`, `emblems/ZZZ.webp`, [``]),
-  JADE_ROSES: coreOrganisationBuilder(`Jade Roses`, `emblems/JadeRoses.webp`, [``]),
-  RED_STAGS: coreOrganisationBuilder(`Red Stags`, `emblems/RedStags.webp`, [``]),
-  EBONBLADES: coreOrganisationBuilder(`Ebonblades`, `emblems/Ebonblades.webp`, [``]),
-  BLACK_KNIGHTS: coreOrganisationBuilder(`Black Knights`, `emblems/BrytthBlackKnights.webp`, [``]),
-  KNIGHTS_WARDEN: coreOrganisationBuilder(`Knights Warden`, `emblems/AllaireKnightsWarden.webp`, [``]),
-  KNIGHTS_BLUE_ROSE: coreOrganisationBuilder(`Knights of the Blue Rose`, `emblems/AllaireBlueRose.webp`, [``]),
+  PALE_HOST: coreOrganisationBuilder(`Pale Host`, GIT_HOSTED(`emblems`,`ZZZ.webp`), [``]),
+  BAND_OF_SONS: coreOrganisationBuilder(`Band of Sons`, GIT_HOSTED(`emblems`,`ZZZ.webp`), [``]),
+  JADE_ROSES: coreOrganisationBuilder(`Jade Roses`, GIT_HOSTED(`emblems`,`JadeRoses.webp`), [``]),
+  RED_STAGS: coreOrganisationBuilder(`Red Stags`, GIT_HOSTED(`emblems`,`RedStags.webp`), [``]),
+  EBONBLADES: coreOrganisationBuilder(`Ebonblades`, GIT_HOSTED(`emblems`,`Ebonblades.webp`), [``]),
+  BLACK_KNIGHTS: coreOrganisationBuilder(`Black Knights`, GIT_HOSTED(`emblems`,`BrytthBlackKnights.webp`), [``]),
+  KNIGHTS_WARDEN: coreOrganisationBuilder(`Knights Warden`, GIT_HOSTED(`emblems`,`AllaireKnightsWarden.webp`), [``]),
+  KNIGHTS_BLUE_ROSE: coreOrganisationBuilder(`Knights of the Blue Rose`, GIT_HOSTED(`emblems`,`AllaireBlueRose.webp`), [``]),
 }
 
 
 export const ORGANISATION_Core_organisations = {
   ...ARCADIA_MERCENARIES,
-  SWORDS_OF_DAMOCLES: coreOrganisationBuilder(`Swords of Damocles`, `emblems/Damocles.webp`, [``]),
-  SHARDS_OF_DAMOCLES: coreOrganisationBuilder(`Shards of Damocles`, `emblems/DamoclesShards.webp`, [``]),
-  KNIGHT_COMMANDO: coreOrganisationBuilder(`Knight Commando`, `emblems/DamoclesKnightCommando.webp`, [``]),
-  REMNANT: coreOrganisationBuilder(`The Remnant`, `emblems/DamoclesRemnant.webp`, [``]),
-  HARLEQUINS_REVELRY: coreOrganisationBuilder(`Harlequin's Revelry`, `emblems/ZZZ.webp`, [``]),
-  VINDICTIS: coreOrganisationBuilder(`Vindictis`, `emblems/ZZZ.webp`, [``]),
-  PROMETHEUS_INITIATIVE: coreOrganisationBuilder(`Prometheus Initiative`, `emblems/Prometheus.webp`, [``]),
-  LEGION: coreOrganisationBuilder(`The Legion`, `emblems/ZZZ.webp`, [``]),
-  MESSAN_REBELLION: coreOrganisationBuilder(`Messan Rebellion`, `emblems/ZZZ.webp`, [``]),
-  TRINITY: coreOrganisationBuilder(`Trinity`, `emblems/ZZZ.webp`, [``]),
-  ZEALOTS: coreOrganisationBuilder(`Zealots`, `emblems/ZZZ.webp`, [``]),
-  ALKAS: coreOrganisationBuilder(`Alkas Family`, `emblems/Alkas.webp`, [``]),
-  RAVENSKRIEG: coreOrganisationBuilder(`Ravenskrieg Family`, `emblems/Ravenskrieg.webp`, [``]),
-  ROYAL_OAK: coreOrganisationBuilder(`Royal Oak`, `emblems/RoyalOak.webp`, [``]),
+  SWORDS_OF_DAMOCLES: coreOrganisationBuilder(`Swords of Damocles`, GIT_HOSTED(`emblems`,`Damocles.webp`), [``]),
+  SHARDS_OF_DAMOCLES: coreOrganisationBuilder(`Shards of Damocles`, GIT_HOSTED(`emblems`,`DamoclesShards.webp`), [``]),
+  KNIGHT_COMMANDO: coreOrganisationBuilder(`Knight Commando`, GIT_HOSTED(`emblems`,`DamoclesKnightCommando.webp`), [``]),
+  REMNANT: coreOrganisationBuilder(`The Remnant`, GIT_HOSTED(`emblems`,`DamoclesRemnant.webp`), [``]),
+  HARLEQUINS_REVELRY: coreOrganisationBuilder(`Harlequin's Revelry`, GIT_HOSTED(`emblems`,`ZZZ.webp`), [``]),
+  VINDICTIS: coreOrganisationBuilder(`Vindictis`, GIT_HOSTED(`emblems`,`ZZZ.webp`), [``]),
+  PROMETHEUS_INITIATIVE: coreOrganisationBuilder(`Prometheus Initiative`, GIT_HOSTED(`emblems`,`Prometheus.webp`), [``]),
+  LEGION: coreOrganisationBuilder(`The Legion`, GIT_HOSTED(`emblems`,`ZZZ.webp`), [``]),
+  MESSAN_REBELLION: coreOrganisationBuilder(`Messan Rebellion`, GIT_HOSTED(`emblems`,`ZZZ.webp`), [``]),
+  TRINITY: coreOrganisationBuilder(`Trinity`, GIT_HOSTED(`emblems`,`ZZZ.webp`), [``]),
+  ZEALOTS: coreOrganisationBuilder(`Zealots`, GIT_HOSTED(`emblems`,`ZZZ.webp`), [``]),
+  ALKAS: coreOrganisationBuilder(`Alkas Family`, GIT_HOSTED(`emblems`,`Alkas.webp`), [``]),
+  RAVENSKRIEG: coreOrganisationBuilder(`Ravenskrieg Family`, GIT_HOSTED(`emblems`,`Ravenskrieg.webp`), [``]),
+  ROYAL_OAK: coreOrganisationBuilder(`Royal Oak`, GIT_HOSTED(`emblems`,`RoyalOak.webp`), [``]),
 };

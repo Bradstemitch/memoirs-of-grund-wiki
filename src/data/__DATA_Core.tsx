@@ -21,6 +21,7 @@ import { NATION_Core_ElvenRealms, NATION_Core_GoblinRealms, NATION_Core_HumanRea
 import { ORGANISATION_Core_organisations } from './organisations/organisations';
 import { CITY_Core_Human } from './locations/humanCities';
 import { LOCATION_Core_Mystical_Sites } from './locations/mysticalSites';
+import { MAGIC_ITEMS_Core_Banners } from './armouryMagic/core/banners';
 
 export const NATION_Core = {
   ...NATION_Core_HumanRealms,
@@ -74,6 +75,7 @@ export const CREATURE_Core = {
 
 export const ARMOURY_Core = {
   ...MAGIC_ITEMS_Core_Armour,
+  ...MAGIC_ITEMS_Core_Banners,
   ...MAGIC_ITEMS_Core_Weapons,
   ...MAGIC_ITEMS_Core_WondrousItems,
 };
