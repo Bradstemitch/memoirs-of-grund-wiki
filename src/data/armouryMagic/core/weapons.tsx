@@ -1,3 +1,4 @@
+import { GIT_HOSTED } from '../../../images/_images';
 import { coreItemMagicBuilder } from '../../../utils/builders';
 
 const human = [`Humanoid`, `humanoid`, `Human`];
@@ -22,7 +23,7 @@ const factions = {
 export const MAGIC_ITEMS_Core_Weapons = {
   ACHILLES_SPEAR: coreItemMagicBuilder([`Achilles' Spear`], [], [` `], [...tags]),
   ALDER_BLADE: coreItemMagicBuilder([`Alder Blade`], [], [` `], [...tags]),
-  ASCALON: coreItemMagicBuilder([`Ascalon`], [`Sword`, `Lance`], [` `], [...tags]),
+  ASCALON: coreItemMagicBuilder([`Ascalon`], [`Sword`, `Lance`], [` `, GIT_HOSTED(`items`, `Sword_Legendary`)[1]], [...tags]),
   BALMUNG: coreItemMagicBuilder([`Balmung`], [], [` `], [...tags]),
   BEAGALLTACH: coreItemMagicBuilder([`Beagalltach`], [], [` `], [...tags]),
   BODHMALLS_DARTS: coreItemMagicBuilder([`Bodhmall's Darts`], [], [` `], [...tags]),
