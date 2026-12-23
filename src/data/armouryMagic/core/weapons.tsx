@@ -22,8 +22,8 @@ const factions = {
 
 export const MAGIC_ITEMS_Core_Weapons = {
   ACHILLES_SPEAR: coreItemMagicBuilder([`Achilles' Spear`], [], [` `], [...tags]),
-  ALDER_BLADE: coreItemMagicBuilder([`Alder Blade`], [], [` `], [...tags]),
-  ASCALON: coreItemMagicBuilder([`Ascalon`], [`Sword`, `Lance`], [` `, GIT_HOSTED(`items`, `Sword_Legendary`)[1]], [...tags]),
+  ALDER_BLADE: coreItemMagicBuilder([`Alder Blade`], [], [` `, GIT_HOSTED(`items`, `SwordLegendary.webp`)[1]], [...tags]),
+  ASCALON: coreItemMagicBuilder([`Ascalon`], [`Sword`, `Lance`], [` `, GIT_HOSTED(`items`, `SwordLegendary.webp`)[1]], [...tags]),
   BALMUNG: coreItemMagicBuilder([`Balmung`], [], [` `], [...tags]),
   BEAGALLTACH: coreItemMagicBuilder([`Beagalltach`], [], [` `], [...tags]),
   BODHMALLS_DARTS: coreItemMagicBuilder([`Bodhmall's Darts`], [], [` `], [...tags]),
