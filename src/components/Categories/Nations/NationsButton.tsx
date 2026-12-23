@@ -1,10 +1,40 @@
 import React from 'react';
-import { EMBLEM, THUMBNAIL } from '../../../images/_images';
+import latinize from 'latinize';
 
-function ImageButton({ item, width, nameOverride, imageBool }: { item: any; width: number; nameOverride?: string, imageBool?: boolean }) {
+import { EMBLEM, THUMBNAIL } from '../../../images/_images';
+import { ARMOURY_Core } from '../../../data/__DATA_Core';
+import { magicItemTraitsDnD5e } from '../../../data/armouryMagic/stats/DnD5e/_stats';
+
+function ImageButton({
+  item,
+  width,
+  nameOverride,
+  imageBool,
+  rarityBool,
+}: {
+  item: any;
+  width: number;
+  nameOverride?: string,
+  imageBool?: boolean,
+  rarityBool?: boolean,
+}) {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
   };
+  const rarity = rarityBool ?
+    magicItemTraitsDnD5e[latinize(item.name).split(` `).join(`_`).replace(/[^\w.]|\s_-/g, ``).toUpperCase()] && magicItemTraitsDnD5e[latinize(item.name).split(` `).join(`_`).replace(/[^\w.]|\s_-/g, ``).toUpperCase()].rarity
+    : ''
+  const borderBool = rarityBool ? `solid` : `none`
+  const rarityBorder = (
+    rarity === `Common` ? `lightGrey` :
+      rarity === `Uncommon` ? `lightGreen` :
+        rarity === `Rare` ? `lightBlue` :
+          rarity === `VeryRare` ? `lightPurple` :
+            rarity === `Legendary` ? `yellow` :
+              rarity === `Artifact` ? `purple` :
+                `transparent`
+  )
+
   return (
     // <div style={{
     //     'width': width + 'px',
@@ -26,6 +56,8 @@ function ImageButton({ item, width, nameOverride, imageBool }: { item: any; widt
             width: width - 20 + `px`,
             minHeight: width - 20 + `px`,
             display: `inline-block`,
+            borderStyle: borderBool,
+            borderColor: rarityBorder,
           }}
         ></img>
       }

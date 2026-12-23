@@ -66,14 +66,13 @@ function MagicItemsRouting(props: any) {
                       </TableRow>
                       <TableRow sx={{ '& > .MuiTableCell-root': { borderBottom: `unset`, }, }}>
                         <TableCell>
-                          {magicItems.filter((i: any) => i.tags.some((e: any) => type == e))
-                            .map((item) => {
+                          {magicItems.filter((i: any) => i.tags.some((e: any) => type == e)).map((item) => {
                               return (
                                 <Link
                                   key={item.fileName + `-creaturePage-Link`}
                                   to={`/magicItems/${item.fileName}`}
                                 >
-                                  {ImageButton({ item: item, width: 80, imageBool: false })}
+                                  {ImageButton({ item: item, width: 80, rarityBool: true })}
                                 </Link>
                               );
                             })}

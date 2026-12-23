@@ -29,7 +29,7 @@ const namedMagicWeapons = {
   ASCALON: {
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         It has 3 charges, and it regains 1d3 expended charges daily at dawn. When you fail a Saving Throw against a dragon while carrying it, you can use your reaction to expend 1 of its charges to succeed on that Saving Throw instead.
@@ -55,7 +55,7 @@ const namedMagicWeapons = {
   ASSASSINS_KISS: {
     type: 'Weapon',
     base: dnd5e_wep_dagger(false, 1),
-    rarity: 'Rare',
+    rarity: 'Very Rare',
     description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
@@ -70,7 +70,7 @@ const namedMagicWeapons = {
   BALMUNG: { //TODO
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
@@ -85,7 +85,7 @@ const namedMagicWeapons = {
   BEAGALLTACH: { //TODO
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
@@ -100,7 +100,7 @@ const namedMagicWeapons = {
   CALADBOLG: {
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         <strong><em>{`   Random Properties. `}</em></strong>
@@ -134,7 +134,8 @@ const namedMagicWeapons = {
   CLARENT: {
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare', description: (<>
+    rarity: 'Legendary',
+    description: (<>
       <p>
         <strong><em>{`   Sword of the King. `}</em></strong>
         Clarent can only be attuned by the being it deems to possess qualities worthy of a monarch.
@@ -185,7 +186,7 @@ const namedMagicWeapons = {
   COSGARACH_MHOR: { //TODO
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
@@ -200,7 +201,7 @@ const namedMagicWeapons = {
   CRUADH_CHOSGARACH: { //TODO
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
@@ -215,7 +216,7 @@ const namedMagicWeapons = {
   DURENDAL: { //TODO
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
@@ -230,7 +231,8 @@ const namedMagicWeapons = {
   DYRNWYN: {
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare', description: (<>
+    rarity: 'Legendary',
+    description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
         You gain a +2 bonus to attack and damage rolls made with this Magic Weapon. When you hit an Undead with it, that target takes an extra 1d8 radiant damage.
@@ -246,7 +248,7 @@ const namedMagicWeapons = {
       dnd5e_wep_shortsword(false, 1),
       dnd5e_wep_longsword(false, 1),
     ],
-    rarity: 'Rare',
+    rarity: 'Artifact',
     description: (<>
       <p>
         <strong><em>{`   Properties Gift of The Lady of The Lake. `}</em></strong>
@@ -311,7 +313,7 @@ const namedMagicWeapons = {
   EXETUS: {
     type: 'Weapon',
     base: dnd5e_wep_longbow(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         As a bonus action, speak a command word for following benefits
@@ -326,7 +328,7 @@ const namedMagicWeapons = {
   FAILNAUGHT: {
     type: 'Weapon',
     base: dnd5e_wep_longbow(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         When making an attack with this bow, instead of rolling to hit, the target must make a DC 25 Dexterity Saving Throw, taking half damage on a success
@@ -341,7 +343,7 @@ const namedMagicWeapons = {
   FANGS_OF_CERBERUS: { //TODO
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
@@ -356,7 +358,7 @@ const namedMagicWeapons = {
   FIACLA: {
     type: 'Weapon',
     base: dnd5e_wep_greataxe(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
@@ -371,7 +373,7 @@ const namedMagicWeapons = {
   FRAGARACH: {
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
       </p>
@@ -380,7 +382,7 @@ const namedMagicWeapons = {
   GAE_ASSAIL: { //TODO
     type: 'Weapon',
     base: dnd5e_wep_longsword(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         <strong><em>{`   Magic Weapon. `}</em></strong>
@@ -395,7 +397,7 @@ const namedMagicWeapons = {
   GAE_BULG: {
     type: 'Weapon',
     base: dnd5e_wep_spear(false, 2),
-    rarity: 'Rare',
+    rarity: 'Artifact',
     description: (<>
       <p>
         Scáthach’s Gift. To become attuned to Gae Bolg the wielder must complete special training. This requires 10 days of downtime, during which the player must travel to the wilderness and use the spear to defeat a beast of Large or greater size in single combat.
@@ -411,7 +413,7 @@ const namedMagicWeapons = {
   GAE_BUIDHE: {
     type: 'Weapon',
     base: dnd5e_wep_spear(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         Magic Weapon (Gáe Buidhe). You gain a +1 bonus to attack and damage rolls made with this Magic Weapon.
@@ -421,7 +423,7 @@ const namedMagicWeapons = {
   GAE_DEARG: {
     type: 'Weapon',
     base: dnd5e_wep_pike(false, 1),
-    rarity: 'Rare',
+    rarity: 'Legendary',
     description: (<>
       <p>
         Magic Weapon (Gáe Dearg). You gain a +2 bonus to attack and damage rolls made with this Magic Weapon.
