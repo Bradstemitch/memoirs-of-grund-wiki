@@ -37,7 +37,7 @@ export const MAGIC_ITEMS_Core_Weapons = {
   DURENDAL: coreItemMagicBuilder([`Durendal`], [], [` `, GIT_HOSTED(`items`, `WeaponSwordLegendary.webp`)[1]], [...tags]),
   ELVEN_BLADE: coreItemMagicBuilder([`Elven Blade`], [], [` `, GIT_HOSTED(`items`, `WeaponSwordLegendary.webp`)[1]], [...tags]),
   ELVEN_BOW: coreItemMagicBuilder([`Elven Bow`], [], [` `, GIT_HOSTED(`items`, `WeaponBowLegendary.webp`)[1]], [...tags]),
-  EXCALIBUR: coreItemMagicBuilder([`Excalibur`, `the Sword of Promised Victory`], [], [`https://i.pinimg.com/originals/33/10/dd/3310ddc6a803e5d1328f7b6515a0eb3f.jpg`, GIT_HOSTED(`items`, `WeaponSwordLegendary.webp`)[1]], [...tags]),
+  EXCALIBUR: coreItemMagicBuilder([`Excalibur`, `the Sword of Promised Victory`], [], [`https://i.pinimg.com/originals/33/10/dd/3310ddc6a803e5d1328f7b6515a0eb3f.jpg`, GIT_HOSTED(`items`, `ArtifactExcalibur.webp`)[1]], [...tags]),
   FAILNAUGHT: coreItemMagicBuilder([`Failnaught`], [], [` `, GIT_HOSTED(`items`, `WeaponBowLegendary.webp`)[1]], [...tags]),
   FANGS_CERBERUS: coreItemMagicBuilder([`Fangs of Cerberus`], [], [` `], [...tags]),
   FIACLA: coreItemMagicBuilder([`Fiacla`], [], [` `], [...tags]),
