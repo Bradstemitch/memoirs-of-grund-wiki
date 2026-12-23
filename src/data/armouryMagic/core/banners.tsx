@@ -20,5 +20,5 @@ const factions = {
 };
 
 export const MAGIC_ITEMS_Core_Banners = {
-  AQUILA_LOST_LEGION: coreItemMagicBuilder([`Aquila of the Lost Legion`], [], [`http://www.digital-eel.com/scans/images/swords_fishy_big.gif`], [...tags]),
+  AQUILA_LOST_LEGION: coreItemMagicBuilder([`Aquila of the Lost Legion`], [], [` `], [...tags]),
 };

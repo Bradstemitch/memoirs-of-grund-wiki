@@ -35,8 +35,8 @@ function WikiPageBuilder(props: CreatureBoxProps) {
       : context.name) + (context.epitath ? `, ${context.epitath}` : ``);
   return (
     <div style={{ width: props.width, height: props.height }}>
-      <h2>{header}</h2>
       {WikiBar(context)}
+      <h2>{header}</h2>
       <TabContext value={value}>
         <TabList onChange={handleChange} aria-label="lab API tabs example">
           {context.fileLoc === `creatures` && (

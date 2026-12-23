@@ -1,3 +1,5 @@
+import React from 'react';
+
 export const EMBLEM = import.meta.glob(`./emblems/*.webp`, {
   eager: true,
   import: `default`,

@@ -29,7 +29,7 @@ function ImageButton({ item, width, nameOverride, imageBool }: { item: any; widt
           }}
         ></img>
       }
-      <p>{nameOverride ? nameOverride : item.name}</p>
+      <p style={{ margin: '4px', textAlign: 'center' }}>{nameOverride ? nameOverride : item.name}</p>
     </button>
     // </div>
   );

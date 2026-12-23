@@ -22,6 +22,7 @@ import { ORGANISATION_Core_organisations } from './organisations/organisations';
 import { CITY_Core_Human } from './locations/humanCities';
 import { LOCATION_Core_Mystical_Sites } from './locations/mysticalSites';
 import { MAGIC_ITEMS_Core_Banners } from './armouryMagic/core/banners';
+import { CHARACTER_Core_Sorting } from './characters/core/humans';
 
 export const NATION_Core = {
   ...NATION_Core_HumanRealms,
@@ -33,7 +34,7 @@ export const CITY_Core = {
   ...CITY_Core_Human,
 };
 
-export const LOCATION_Core ={
+export const LOCATION_Core = {
   ...LOCATION_Core_Mystical_Sites,
 }
 
@@ -97,69 +98,5 @@ export const SPECIES_Core = {
 };
 
 export const CHARACTER_Core = {
-  ABADDON: coreCharacterBuilder(`Abaddon`, ``, [`Demon`], ``),
-  ABRAHAM_VAN_HELSING: coreCharacterBuilder(`Abraham`, `Van Helsing`, [`Human`, `Allaire`], ``),
-  ACHILLES: coreCharacterBuilder(`Achilles`, ``, [`Human`, `Mycenae`], ``),
-  ALEC: coreCharacterBuilder(`Alec`, ``, [`Human`, `Messar`], `Alec the Valkyr`),
-  ANEURIN: coreCharacterBuilder(`Aneurin`, ``, [`Human`, `Damocles`], ``),
-  ANUBIS: coreCharacterBuilder(`Anubis`, ``, [`Inpw`, `Kebech`], ``),
-  ARLYSS_KNIGHT: coreCharacterBuilder(`Arlyss`, `Knight`, [`Human`, `Dragon`, `Damocles`], `Arr-lys nigh-t`),
-  ARTHUR_PENDRAGON: coreCharacterBuilder(`Arthur`, `Pendragon`, [`Human`, `Brytth`], ``),
-  ASH: coreCharacterBuilder(`Ash`, ``, [`Dryad`], ``),
-  AURELIA: coreCharacterBuilder(`Aurelia`, ``, [`Dragon`, `Legion`], ``),
-  BALOR: coreCharacterBuilder(`Balor`, ``, [`Human`, `Fomoire`], ``),
-  BARDR: coreCharacterBuilder(`Bárðr`, ``, [`Dwarf`], `Par-wer`),
-  BEHEMOTH: coreCharacterBuilder(`Behemoth`, ``, [`Primordial`], ``),
-  CERBERUS: coreCharacterBuilder(`Cerberus`, ``, [`Human`, `Vampire`, `Vindictis`, `Legion`], ``),
-  DAG_INN_VAENI: coreCharacterBuilder(`Dag`, `Inn Væni`, [`Human`, `Krasaheim`], `Dar-g inn `),
-  ELIJAH_SPENCER: coreCharacterBuilder(`Elijah`, `Spencer`, [`Human`, `Vindictis`], ``),
-  ELM: coreCharacterBuilder(`Elm`, ``, [`Dryad`], ``),
-  ELVA_KNIGHT: coreCharacterBuilder(`Elva`, `Knight`, [`Human`, `Legion`], ``),
-  EMRY_BARNETT: coreCharacterBuilder(`Emry`, `Barnett`, [`Human`, `Legion`], ``),
-  ESSYLT: coreCharacterBuilder(`Essylt`, ``, [`Scourge`, `Legion`], ``),
-  EZRA: coreCharacterBuilder(`Ezra`, ``, [`Elf`, `Damocles`], ``),
-  FIADH_O_CIONAOITH: coreCharacterBuilder(`Fiadh`, `Ó Cionaoith`, [`Human`, `Fomoire`], `fee-a oh key-uh-nee`),
-  FORGOTTEN_KING: coreCharacterBuilder(`Forgotten King`, ``, [`Demon`], ``),
-  GUAIRE_O_RIAGAIN: coreCharacterBuilder(`Guaire`, `Ó Riagáin`, [`Human`, `Fomoire`], `Goo-ore oh Ree-gone`),
-  ICARUS: coreCharacterBuilder(`Icarus`, ``, [`Human`, `Legion`], ``),
-  IRA: coreCharacterBuilder(`Ira`, ``, [`Dragon`, `Allaire`], ``),
-  IRIS_VON_RAVENSKRIEG: coreCharacterBuilder(`Iris`, `Von Ravenskrieg`, [`Human`, `Arcadia`], ``),
-  KATHLEEN_SPENCER: coreCharacterBuilder(`Kathleen`, `Spencer`, [`Human`, `Damocles`], ``),
-  KITAI_MASAMUNE: coreCharacterBuilder(`Kitai`, `Masamune`, [`Human`, `Akitsudo`], ``), //(鍛代 雅志)
-  LEALIAVAN_HELSING: coreCharacterBuilder(`Lealiavan`, `Helsing`, [`Human`, `Allaire`], ``),
-  LEGION: coreCharacterBuilder(`Legion`, ``, [`Demon`], ``),
-  LETA: coreCharacterBuilder(`Leta`, ``, [`Dragon`, `Messar`], ``),
-  LEVIATHAN: coreCharacterBuilder(`Leviathan`, ``, [`Primordial`], ``),
-  LILITH_FAIRE: coreCharacterBuilder(`Lilith`, `Faire`, [`Elf`, `Messar`], ``),
-  LYRA_VITAE: coreCharacterBuilder(`Lyra`, `Vitae`, [`Dragon`, `Messar`], ``),
-  MAGNUS: coreCharacterBuilder(`Magnus`, ``, [`Demon`], ``),
-  BRYTTHANICUS: coreCharacterBuilder(`Brytthanicus`, ``, [`Human`, `Carne`], ``),
-  MEDEA: coreCharacterBuilder(`Medea`, ``, [`Human`, `Mycenae`], ``),
-  MORDRED: coreCharacterBuilder(`Mordred`, ``, [`Human`, `Vampire`, `Brytth`, `Black Knight`], ``),
-  MORGAN_LE_FAY: coreCharacterBuilder(`Morgan`, `Le Fay`, [`Human`, `Brytth`], ``),
-  MORRIGAN: coreCharacterBuilder(`Morrigan`, ``, [`Demon`], ``),
-  NEMED: coreCharacterBuilder(`Nemed`, ``, [`Human`, `Fomoire`], ``),
-  NIAMH: coreCharacterBuilder(`Niamh`, ``, [`Fairy`, `Sylvan`], ``),
-  NIMUE: coreCharacterBuilder(`Nimue`, ``, [`Brytth`], ``),
-  NOLA_THESOTI: coreCharacterBuilder(`Nola`, `Thesoti`, [`Human`, `Messar`], ``),
-  NOTT_INN_RAUDI: coreCharacterBuilder(`Nótt`, `Inn Rauði`, [`Human`, `Krasaheim`], `Nor-t inn Row-see`),
-  OAK: coreCharacterBuilder(`Oak`, ``, [`Dryad`], ``),
-  OBERON_VALERIAN: coreCharacterBuilder(`Oberon`, `Valerian`, [`Human`, `Dragon`, `Vindictis`], ``),
-  PAX: coreCharacterBuilder(`Pax`, ``, [`Human`, `Werewolf`, `Messar`], ``),
-  REAPER: coreCharacterBuilder(`Reaper`, ``, [`Legion`], ``),
-  RED: coreCharacterBuilder(`Red`, ``, [`Elf`, `Red Stags`], ``),
-  SCATHACH: coreCharacterBuilder(`Scáthach`, ``, [`Elf`, `Sylvan`], ``),
-  SETT: coreCharacterBuilder(`Sett`, ``, [`Dragon`, `Kebech`], ``),
-  TAXMAN: coreCharacterBuilder(`TAXMAN`, ``, [`Human`, `Messar`], ``),
-  THORN: coreCharacterBuilder(`Thorn`, ``, [`Dryad`], ``),
-  THRESTROM: coreCharacterBuilder(`Threstrom`, ``, [`Human`, `Gol`], ``),
-  THULKATAR: coreCharacterBuilder(`Thul"Katar`, ``, [`Orc`], ``),
-  TRENTIN_FULLERTON: coreCharacterBuilder(`Trentin`, `Fullerton`, [`Human`, `Vindictis`], ``),
-  WRATH: coreCharacterBuilder(`Wrath`, ``, [`Demon`], ``),
-  ZUBEIR_ALKAS: coreCharacterBuilder(`Zubeir`, `Alkas`, [`Human`, `Fomoire`], ``),
-  ZYZ: coreCharacterBuilder(`Zyz`, ``, [`Primordial`], ``),
-  MORRIGAN_BADB: coreCharacterBuilder(`Badb`, `Morrigan`, [`Primordial`], ``),
-  MORRIGAN_MACHA: coreCharacterBuilder(`Macha`, `Morrigan`, [`Primordial`], ``),
-  MORRIGAN_NEMAIN: coreCharacterBuilder(`Nemain`, `Morrigan`, [`Primordial`], ``),
-  TWIG: coreCharacterBuilder(`Twig`, ``, [`Goblin`], ``),
+  ...CHARACTER_Core_Sorting,
 };

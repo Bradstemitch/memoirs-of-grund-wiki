@@ -21,7 +21,8 @@ function CreaturesRouting(props: any) {
             <tbody>
               {creatureTypes.map((creatureType: any) => {
                 const withType = CreatureList.filter((i: any) => i.tags!.some((e: any) => creatureType.type == e));
-                const noSubtype = creatureType.subtypes && withType.filter((i: any) => !i.tags.some((e: any) => creatureType.subtypes.includes(e))); if (withType.length > 0) {
+                const noSubtype = creatureType.subtypes && withType.filter((i: any) => !i.tags.some((e: any) => creatureType.subtypes.includes(e)));
+                if (withType.length > 0) {
                   return (
                     <Fragment key={creatureType.type + `-creaturesRouting-creatureType-div`} >
                       <TableRow>
@@ -29,10 +30,17 @@ function CreaturesRouting(props: any) {
                           <strong key={creatureType.type + `-creaturesRouting-creatureType-header`} > {creatureType.type} </strong>
                         </TableCell>
                       </TableRow>
+
                       {((creatureType.subtypes && noSubtype.length > 0) || !creatureType.subtypes) && (
                         <TableRow sx={{ '& > .MuiTableCell-root': { borderBottom: `unset`, }, }} >
                           <TableCell style={{ width: `70px` }} />
-                          <TableCell> {creatureType.subtypes ? CreatureListGen(noSubtype) : CreatureListGen(withType)} </TableCell>
+                          <TableCell>
+                            {
+                              creatureType.subtypes ?
+                                CreatureListGen(noSubtype)
+                                : CreatureListGen(withType)
+                            }
+                          </TableCell>
                         </TableRow>
                       )}
                       {creatureType.subtypes && creatureType.subtypes.map((subtype: string) => {
@@ -63,12 +71,17 @@ function CreaturesRouting(props: any) {
 }
 
 function CreatureListGen(creatureList: any) {
-  return (<> {creatureList.map((creature: any) => (<>
-    <Link key={creature.fileName + `-creaturesRouting-creature-Link`} to={`/creatures/${creature.fileName}`} >
-      <button key={creature.fileName + `-creaturesRouting-creature-Button`} >
-        <div>{creature.name}</div>
-      </button>
-    </Link>{` `} </>))} </>);
+  return (
+    <>
+      {creatureList.map((creature: any) => (
+        <>
+          <Link key={creature.fileName + `-creaturesRouting-creature-Link`} to={`/creatures/${creature.fileName}`} >
+            <button key={creature.fileName + `-creaturesRouting-creature-Button`} >
+              <div>{creature.name}</div>
+            </button>
+          </Link>
+        </>))}
+    </>);
 }
 
 export default CreaturesRouting;

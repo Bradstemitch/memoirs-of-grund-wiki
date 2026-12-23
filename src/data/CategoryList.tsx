@@ -73,7 +73,7 @@ export const itemTypes: any = {
   WFRP4e: [`Armour`, `Weapon`, `Adventuring Gear`, `Tool`],
 };
 
-function categoryBuilder(single: string, plural: string | null, subCat?: any) {
+export function categoryBuilder(single: string, plural: string | null, subCat?: any) {
   return {
     single: single,
     plural: plural || single + `s`,
@@ -81,32 +81,6 @@ function categoryBuilder(single: string, plural: string | null, subCat?: any) {
     subCat: subCat,
   };
 }
-export const factions: any = [
-  categoryBuilder(`Elf`, `Elves`, [
-    categoryBuilder(`Alder`, `Alder`),
-    categoryBuilder(`Sylvan`, null),
-    categoryBuilder(`Drow`, `Drow`),
-  ]),
-  categoryBuilder(`Human Kingdom`, null, [
-    categoryBuilder(`Akitsudo`, null),
-    categoryBuilder(`Allaire`, null),
-    categoryBuilder(`Brytth`, null),
-    categoryBuilder(`Carne`, null),
-    categoryBuilder(`Damocles`, null),
-    categoryBuilder(`Fomoire`, null),
-    categoryBuilder(`Gol`, `Gol`),
-    categoryBuilder(`Krasaheim`, null),
-    categoryBuilder(`Legion`, null),
-    categoryBuilder(`Messar`, null),
-    categoryBuilder(`Mycenae`, null),
-    categoryBuilder(`Vindictis`, null),
-  ]),
-  categoryBuilder(`Dryad`, null),
-  categoryBuilder(`Primordial`, null),
-  categoryBuilder(`Damocles`, `Damocles`),
-  categoryBuilder(`Vindictis`, `Vindictis`),
-  categoryBuilder(`Promethean`, null),
-];
 
 export const creatureTypes = {
   single: `Human`,

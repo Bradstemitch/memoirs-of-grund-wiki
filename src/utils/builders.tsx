@@ -31,22 +31,31 @@ function coreBuilder(
 }
 
 export function coreCharacterBuilder(
-  forname: string,
-  surname: string,
-  tags: string[],
-  pronunciation: string
+  {
+    forname,
+    surname,
+    imageLoc,
+    tags,
+    pronunciation
+  }: {
+    forname: string,
+    surname: string,
+    tags: string[],
+    imageLoc?: string[],
+    pronunciation?: string
+  }
 ) {
   const nameObj = {
     fore: forname,
     sur: surname,
   };
-  const image = GIT_HOSTED(`characters`, `${latinize((forname + surname).replace(/\s/g, ``))}.webp`)
+  const image = imageLoc ? imageLoc : GIT_HOSTED(`characters`, `${latinize((forname + surname).replace(/\s/g, ``))}.webp`)
   return coreBuilder({
     name: nameObj,
     filename: (forname + surname).replace(/\s/g, ``),
     fileLoc: `characters`,
-    imageLoc: image[0],
-    thumbImageLoc: image[1],
+    imageLoc: image[0] || '',
+    thumbImageLoc: image[1] || '',
     pronunciation: pronunciation,
     tags: tags
   });
@@ -110,8 +119,8 @@ export function coreNationBuilder(
   });
 }
 export function coreOrganisationBuilder(
-  name: any, 
-  imageLoc: string[], 
+  name: any,
+  imageLoc: string[],
   tags: string[]) {
   return coreBuilder({
     name: name,
@@ -169,7 +178,7 @@ export function coreItemMagicBuilder(
       pronunciation: ``,
       tags: tags
     }),
-    variants: variants,
+    // variants: variants,
     epitath: name[1] || undefined,
   };
 }
