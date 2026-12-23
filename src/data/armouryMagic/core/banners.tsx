@@ -1,3 +1,4 @@
+import { GIT_HOSTED } from '../../../images/_images';
 import { coreItemMagicBuilder } from '../../../utils/builders';
 
 const human = [`Humanoid`, `humanoid`, `Human`];
@@ -20,5 +21,5 @@ const factions = {
 };
 
 export const MAGIC_ITEMS_Core_Banners = {
-  AQUILA_LOST_LEGION: coreItemMagicBuilder([`Aquila of the Lost Legion`], [], [` `], [...tags]),
+  AQUILA_LOST_LEGION: coreItemMagicBuilder([`Aquila of the Lost Legion`], [], [` `, GIT_HOSTED(`items`, `Wep_Banner.webp`)[1]], [...tags]),
 };

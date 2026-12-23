@@ -29,8 +29,8 @@ function ImageButton({
     rarity === `Common` ? `lightGrey` :
       rarity === `Uncommon` ? `lightGreen` :
         rarity === `Rare` ? `lightBlue` :
-          rarity === `VeryRare` ? `lightPurple` :
-            rarity === `Legendary` ? `yellow` :
+          rarity === `Very Rare` ? `lightpink` :
+            rarity === `Legendary` ? `gold` :
               rarity === `Artifact` ? `purple` :
                 `transparent`
   )
@@ -58,6 +58,7 @@ function ImageButton({
             display: `inline-block`,
             borderStyle: borderBool,
             borderColor: rarityBorder,
+            // borderColor: `gold`
           }}
         ></img>
       }
