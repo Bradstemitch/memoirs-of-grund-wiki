@@ -540,6 +540,7 @@ const magicArmour = {
 const achillesArmourRef = {
   ACHILLES_ARMOUR_REFORGED: {
     DnD5e: {
+      rarity: 'Legendary',
       description: (<>
         <p>
           <strong><em>{`   Instinctive Fear. `}</em></strong>

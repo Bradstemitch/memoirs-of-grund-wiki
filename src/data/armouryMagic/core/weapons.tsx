@@ -24,7 +24,7 @@ export const MAGIC_ITEMS_Core_Weapons = {
   ACHILLES_SPEAR: coreItemMagicBuilder([`Achilles' Spear`], [], [` `, GIT_HOSTED(`items`, `Wep_Spear.webp`)[1]], [...tags]),
   ALDER_BLADE: coreItemMagicBuilder([`Alder Blade`], [], [` `, GIT_HOSTED(`items`, `Wep_Sword.webp`)[1]], [...tags]),
   ASSASSINS_KISS: coreItemMagicBuilder([`Assassin's Kiss`], [], [` `, GIT_HOSTED(`items`, `Wep_Sword.webp`)[1]], [...tags]),
-  ASCALON: coreItemMagicBuilder([`Ascalon`], [`Sword`, `Lance`], [` `, GIT_HOSTED(`items`, `Wep_Sword.webp`)[1]], [...tags]),
+  ASCALON: coreItemMagicBuilder([`Ascalon`], [], [` `, GIT_HOSTED(`items`, `Wep_Sword.webp`)[1]], [...tags]),
   BALMUNG: coreItemMagicBuilder([`Balmung`], [], [` `, GIT_HOSTED(`items`, `Wep_Sword.webp`)[1]], [...tags]),
   BEAGALLTACH: coreItemMagicBuilder([`Beagalltach`], [], [` `, GIT_HOSTED(`items`, `Wep_Sword.webp`)[1]], [...tags]),
   BODHMALLS_DARTS: coreItemMagicBuilder([`Bodhmall's Darts`], [], [` `], [...tags]),
@@ -63,6 +63,6 @@ export const MAGIC_ITEMS_Core_Weapons = {
   TALON: coreItemMagicBuilder([`Talon`], [], [` `, GIT_HOSTED(`items`, `Wep_Sword.webp`)[1]], [...tags]),
   TONBOKIRI: coreItemMagicBuilder([`Tonbokiri`], [], [` `, GIT_HOSTED(`items`, `Wep_Spear.webp`)[1]], [...tags]),
   TRACE: coreItemMagicBuilder([`Trace`], [], [` `, GIT_HOSTED(`items`, `Wep_Sword.webp`)[1]], [...tags]),
-  UMBRA: coreItemMagicBuilder([`Umbra`], [`Umbral Envy`, `Umbral Greed`, `Umbral Gluttony`, `Umbral Lust`, `Umbral Pride`, `Umbral Sloth`, `Umbral Wrath`,], [` `], [...tags]),
+  UMBRA: coreItemMagicBuilder([`Umbra`], [], [` `, GIT_HOSTED(`items`, `Sword.webp`)[1]], [...tags]),
   XIPHOS_PELEUS: coreItemMagicBuilder([`Xiphos Peleus`], [], [` `, GIT_HOSTED(`items`, `Wep_Sword.webp`)[1]], [...tags]),
 };
